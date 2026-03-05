@@ -1,0 +1,142 @@
+/* Reset e Definições Globais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+    background-color: #f4f7f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Container Principal */
+.login-container {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 400px;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    animation: fadeIn 0.5s ease-out;
+}
+
+.logo-placeholder {
+    font-size: 28px;
+    font-weight: 800;
+    color: #004a87;
+    margin-bottom: 30px;
+}
+
+h2 {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+    color: #4a5568;
+}
+
+/* Formulário e Inputs */
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+    position: relative;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    color: #718096;
+    margin-bottom: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 16px; /* Evita zoom automático no iOS */
+    transition: all 0.2s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #004a87;
+    box-shadow: 0 0 0 3px rgba(0, 74, 135, 0.1);
+}
+
+/* Erros Visuais */
+input.error-input {
+    border-color: #e53e3e;
+    background-color: #fff5f5;
+}
+
+.error-message {
+    color: #e53e3e;
+    font-size: 12px;
+    margin-top: 5px;
+    display: block;
+}
+
+/* Links e Botão */
+.forgot-password {
+    display: block;
+    text-align: right;
+    font-size: 13px;
+    color: #004a87;
+    text-decoration: none;
+    margin-top: 8px;
+}
+
+.btn-login {
+    width: 100%;
+    padding: 14px;
+    background-color: #004a87;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-login:hover:not(:disabled) {
+    background-color: #003366;
+}
+
+.btn-login:disabled {
+    background-color: #cbd5e0;
+    cursor: not-allowed;
+}
+
+.footer-links {
+    margin-top: 30px;
+    font-size: 14px;
+    color: #718096;
+}
+
+.footer-links a {
+    color: #004a87;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Responsividade Extra */
+@media (max-width: 480px) {
+    .login-container {
+        padding: 30px 20px;
+        box-shadow: none; /* Em telas muito pequenas, o design flat costuma ser melhor */
+        background-color: transparent;
+    }
+    body { background-color: #ffffff; }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

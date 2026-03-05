@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Maia V1.0</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="login-container">
+        <header class="logo">
+            <div class="logo-placeholder">Maia.chat</div>
+        </header>
+
+        <section class="login-content">
+            <h2>Acesse sua conta</h2>
+
+            <form id="loginForm" novalidate>
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" placeholder="Seu e-mail profissional" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Senha</label>
+                    <input type="password" id="password" placeholder="Sua senha" required>
+                    <a href="#" class="forgot-password">Esqueceu a senha?</a>
+                </div>
+
+                <button type="submit" id="btnLogin" class="btn-login">Entrar</button>
+            </form>
+        </section>
+
+        <footer class="footer-links">
+            Não tem uma conta? <a href="#">Fale conosco</a>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
